@@ -76,6 +76,9 @@ Erotica
 Crime
 
 Screenshots
+<img width="1919" height="1035" alt="image" src="https://github.com/user-attachments/assets/b40dc411-fbdd-4a2b-b650-03db5ef2b740" />
+<img width="1919" height="1031" alt="image" src="https://github.com/user-attachments/assets/6dda3037-ccd0-4114-9fc5-6753b9936eb1" />
+<img width="1895" height="1020" alt="image" src="https://github.com/user-attachments/assets/62f853e8-1792-482c-a926-8b66fe4e37bd" />
 
 License
 This project is for educational and practice purposes.
